@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: silver;
+  background: radial-gradient(circle at center, silver 30%, lightslategray 60%);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+main {
+  flex: 1;
+  max-width: 100%;
+}
+header {
+  background-color: lightslategrey;
+  min-width: 100%;
+  text-align: center;
+  font-size: xx-large;
+  padding-top: 10px;
+}
+.ButtonSection {
+  display: flex;
+  background-color: #778899;
+  margin: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0px;
+  width: 100%;
+}
+button {
+  width: 200px;
+  font-size: 1em;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 5px;
+  margin: 5px;
+  height: 50px;
+}
+footer {
+  background-color: lightslategrey;
+  text-align: center;
+}
+.EmployeeBox {
+  display: flex;
+  flex-direction: column;
+  background-color: whitesmoke;
+  border: 5px solid #62707d;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 10px auto;
+  line-height: 30px;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 90%;
+}
+@media (min-width: 700px) {
+  .ButtonSection {
+    display: flex;
+    flex-direction: row;
+  }
+  .EmployeeBox {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    column-gap: 35vw;
+    white-space: nowrap;
+    justify-content: center;
+    align-items: center;
+  }
+  .EmployeeBox div {
+    max-width: 200px;
+  }
+}
+@media (min-width: 1100px) {
+  .EmployeeBox {
+    display: flex;
+    flex-direction: row;
+    gap: 6vw;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    font-size: large;
+  }
+  .EmployeeBox div {
+    display: inline-block;
+    text-align: left;
+    white-space: nowrap;
+    min-width: 180px;
+    vertical-align: top;
+    padding: 5px 0;
+    line-height: 1.2;
+  }
+}
+.hidden {
+  display: none;
+}
